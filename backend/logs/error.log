@@ -1,0 +1,263 @@
+[26-Aug-2025 04:06:53 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:06:55 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:06:56 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:06:57 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:06:58 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:07:00 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:07:02 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:07:02 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1093 Table 'patients' is specified twice, both as a target for 'INSERT' and as a separate source for data in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php:77
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php(77): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 77
+[26-Aug-2025 04:14:10 Europe/Berlin] Error al insertar paciente: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '123123' for key 'ci'
+[26-Aug-2025 04:14:17 Europe/Berlin] Error al insertar paciente: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '123123' for key 'ci'
+[26-Aug-2025 04:21:40 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 65
+[26-Aug-2025 04:21:40 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 81
+[26-Aug-2025 04:21:40 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 82
+[26-Aug-2025 04:21:40 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 84
+[27-Aug-2025 00:29:56 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:29:58 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:30:42 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:30:47 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:30:50 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:30:50 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:30:52 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:30:53 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:31:24 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:31:32 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:31:33 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 00:32:04 Europe/Berlin] No se pudo crear la conexión PDO
+[27-Aug-2025 19:58:52 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 49
+[27-Aug-2025 19:58:52 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 50
+[27-Aug-2025 19:58:52 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 51
+[27-Aug-2025 19:58:52 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 52
+[27-Aug-2025 19:58:52 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 53
+[27-Aug-2025 19:58:52 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 54
+[27-Aug-2025 19:59:23 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 49
+[27-Aug-2025 19:59:23 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 50
+[27-Aug-2025 19:59:23 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 51
+[27-Aug-2025 19:59:23 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 52
+[27-Aug-2025 19:59:23 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 53
+[27-Aug-2025 19:59:23 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\sisdent\backend\controllers\PatientController.php on line 54
+[28-Aug-2025 17:44:36 Europe/Berlin] PHP Warning:  require_once(db.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 9
+[28-Aug-2025 17:44:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'db.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:9
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 9
+[28-Aug-2025 17:44:36 Europe/Berlin] PHP Warning:  require_once(db.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 9
+[28-Aug-2025 17:44:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'db.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:9
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 9
+[28-Aug-2025 17:49:23 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:23 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:21
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:23 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:23 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:21
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:29 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:21
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:29 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:49:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:21
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:53:52 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'carnet' in 'field list' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:21
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(21): PDO->query('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+[28-Aug-2025 17:53:52 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'carnet' in 'field list' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:21
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(21): PDO->query('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 21
+
+
+
+[28-Aug-2025 20:35:53 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:61
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 20:35:53 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:61
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 20:40:21 Europe/Berlin] PHP Warning:  Undefined array key "appointments_date" in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 20:40:21 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:61
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 20:40:21 Europe/Berlin] PHP Warning:  Undefined array key "appointments_date" in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 20:40:21 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:61
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+
+[28-Aug-2025 21:30:37 Europe/Berlin] PHP Warning:  Undefined array key "appointments_date" in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 21:30:37 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:61
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 21:30:37 Europe/Berlin] PHP Warning:  Undefined array key "appointments_date" in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+[28-Aug-2025 21:30:37 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:61
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 61
+
+[28-Aug-2025 21:51:01 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:51:03 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:51:05 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:51:06 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:51:07 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:51:07 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:51:07 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:52:55 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:52:56 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:52:57 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:53:04 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 21:53:05 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'date' in 'where clause' in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:133
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(133): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 133
+[28-Aug-2025 22:03:54 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`clinic_db`.`appointments`, CONSTRAINT `fk_shift` FOREIGN KEY (`shift_id`) REFERENCES `doctor_shifts` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:03:56 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`clinic_db`.`appointments`, CONSTRAINT `fk_shift` FOREIGN KEY (`shift_id`) REFERENCES `doctor_shifts` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:03:57 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`clinic_db`.`appointments`, CONSTRAINT `fk_shift` FOREIGN KEY (`shift_id`) REFERENCES `doctor_shifts` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:04:14 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`clinic_db`.`appointments`, CONSTRAINT `fk_shift` FOREIGN KEY (`shift_id`) REFERENCES `doctor_shifts` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:04:16 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`clinic_db`.`appointments`, CONSTRAINT `fk_shift` FOREIGN KEY (`shift_id`) REFERENCES `doctor_shifts` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:09:40 Europe/Berlin] PHP Warning:  Undefined variable $shift_id in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:09:40 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'shift_id' cannot be null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:09:42 Europe/Berlin] PHP Warning:  Undefined variable $shift_id in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:09:42 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'shift_id' cannot be null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:144
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(144): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 144
+[28-Aug-2025 22:27:58 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'shift_id' cannot be null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:145
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(145): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 145
+[28-Aug-2025 22:28:01 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'shift_id' cannot be null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:145
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(145): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 145
+[28-Aug-2025 22:29:21 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'shift_id' cannot be null in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php:145
+Stack trace:
+#0 C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php(145): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\sisdent\backend\controllers\AppointmentController.php on line 145
+
+
